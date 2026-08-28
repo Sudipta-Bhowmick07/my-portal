@@ -1,0 +1,36 @@
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.title { font-size: 22px; }
+.subtitle { color: var(--text-muted); font-size: 14px; margin-top: 4px; }
+
+.toolbar { display: flex; gap: 10px; margin-bottom: 16px; flex-wrap: wrap; }
+.search { max-width: 280px; }
+
+.newForm {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+  align-items: flex-start;
+}
+.newForm input { flex: 1; min-width: 160px; }
+
+.list { display: flex; flex-direction: column; gap: 10px; }
+.row {
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.rowName { font-weight: 600; font-size: 14px; }
+.rowDesc { color: var(--text-muted); font-size: 13px; margin-top: 3px; }
+.rowMeta { display: flex; align-items: center; gap: 10px; }
+
+.pagination { display: flex; align-items: center; justify-content: center; gap: 12px; margin-top: 18px; font-size: 13px; }

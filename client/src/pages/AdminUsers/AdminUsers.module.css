@@ -1,0 +1,26 @@
+.header { margin-bottom: 20px; }
+.title { font-size: 22px; }
+.subtitle { color: var(--text-muted); font-size: 14px; margin-top: 4px; }
+
+.toolbar { margin-bottom: 16px; max-width: 280px; }
+
+.table { width: 100%; border-collapse: collapse; }
+.table th {
+  text-align: left;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--border);
+}
+.table td {
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--border);
+  font-size: 14px;
+}
+.table tr:last-child td { border-bottom: none; }
+
+.actions { display: flex; gap: 8px; }
+.pagination { display: flex; align-items: center; justify-content: center; gap: 12px; margin-top: 18px; font-size: 13px; }

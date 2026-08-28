@@ -1,0 +1,35 @@
+.header { margin-bottom: 24px; }
+.title { font-size: 22px; }
+.subtitle { color: var(--text-muted); font-size: 14px; margin-top: 4px; }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin-bottom: 28px;
+}
+@media (max-width: 720px) { .grid { grid-template-columns: 1fr; } }
+
+.stat { padding: 18px; }
+.statLabel {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+.statValue { font-size: 26px; font-weight: 700; margin-top: 6px; }
+
+.section { padding: 18px; }
+.sectionTitle { font-size: 15px; margin-bottom: 14px; }
+
+.projectRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 11px 0;
+  border-bottom: 1px solid var(--border);
+}
+.projectRow:last-child { border-bottom: none; }
+.projectName { font-size: 14px; font-weight: 600; }
+.projectMeta { font-size: 12px; color: var(--text-muted); margin-top: 2px; }
